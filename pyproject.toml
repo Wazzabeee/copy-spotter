@@ -44,7 +44,7 @@ copy-spotter = "copy_spotter.cli:main"
 dev = [
     "pytest>=8",
     "pytest-cov>=5",
-    "ruff>=0.6",
+    "ruff>=0.17.6",
     "mypy>=1.11",
     "types-tqdm",
     "pre-commit>=3.7",
